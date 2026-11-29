@@ -4,4 +4,5 @@ profiles["przyogniskuprzodkow"] = {
 "snapshots": [
 	[1795751980,20,1,20.0,20,null],
 	[1795838348,20,1,20.0,20,null],
+	[1795924791,20,1,20.0,20,null],
 ]};
