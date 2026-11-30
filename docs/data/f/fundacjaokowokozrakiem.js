@@ -1233,4 +1233,5 @@ profiles["fundacjaokowokozrakiem"] = {
 	[1795750977,10,1,10.0,3290,null],
 	[1795837367,10,null,null,3290,null],
 	[1795923780,10,null,null,3290,null],
+	[1796010182,10,null,null,3290,null],
 ]};

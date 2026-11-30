@@ -1622,4 +1622,5 @@ profiles["AmiciSportivi"] = {
 	[1795750511,null,33,null,null,null],
 	[1795836908,null,33,null,null,null],
 	[1795923311,null,33,null,null,null],
+	[1796009705,null,33,null,null,null],
 ]};
