@@ -1391,4 +1391,5 @@ profiles["strzelnicatv"] = {
 	[1795838598,760,null,null,null,-1.0],
 	[1795925048,760,null,null,null,null],
 	[1796011452,760,null,null,null,-1.0],
+	[1796097863,760,null,null,null,-1.0],
 ]};
