@@ -1340,4 +1340,5 @@ profiles["EwangeliBus"] = {
 	[1795923679,null,27,null,null,null],
 	[1796010079,null,27,null,null,null],
 	[1796096470,null,27,null,null,null],
+	[1796182881,null,26,null,null,null],
 ]};

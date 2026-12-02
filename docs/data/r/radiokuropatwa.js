@@ -1410,4 +1410,5 @@ profiles["radiokuropatwa"] = {
 	[1786244328,500,null,null,28375,null],
 	[1786330724,500,null,null,28375,null],
 	[1786417168,500,null,null,28375,null],
+	[1796184035,500,1,500.0,28875,null],
 ]};

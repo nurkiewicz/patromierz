@@ -3,4 +3,5 @@ profiles["sobonkarol"] = {
 "name": "Space Pioneers Remaster",
 "snapshots": [
 	[1796097800,260,14,18.57,260,null],
+	[1796184187,310,18,17.22,320,null],
 ]};
