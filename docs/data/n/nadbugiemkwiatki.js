@@ -1,6 +1,6 @@
 var profiles = (profiles === undefined) ? {} : profiles;
 profiles["nadbugiemkwiatki"] = {
-"name": "Nad Bugiem Kwiatki - OGRÓD- FARMA KWIATOWA I EDUKACYJNA",
+"name": "Nad Bugiem Kwiatki - KWIATY • FARMA • ŻYCIE BLISKO NATURY",
 "snapshots": [
 	[1764388008,15,1,15.0,15,null],
 	[1764474757,45,2,22.5,45,null],
@@ -357,4 +357,5 @@ profiles["nadbugiemkwiatki"] = {
 	[1796010843,295,8,36.87,4770,null],
 	[1796097241,295,8,36.87,4800,null],
 	[1796183637,295,8,36.87,4800,null],
+	[1796270070,295,8,36.87,4800,null],
 ]};

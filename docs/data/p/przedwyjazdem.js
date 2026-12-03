@@ -3,4 +3,5 @@ profiles["przedwyjazdem"] = {
 "name": "Sebastian",
 "snapshots": [
 	[1796183980,50,1,50.0,50,null],
+	[1796270418,50,1,50.0,50,null],
 ]};
