@@ -509,4 +509,5 @@ profiles["GuildOfSteel"] = {
 	[1796096662,null,2,null,null,null],
 	[1796183069,null,2,null,null,null],
 	[1796269480,null,2,null,null,null],
+	[1796355865,null,2,null,null,null],
 ]};

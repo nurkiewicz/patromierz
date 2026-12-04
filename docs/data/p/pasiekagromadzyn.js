@@ -1193,4 +1193,5 @@ profiles["pasiekagromadzyn"] = {
 	[1796097403,250,1,250.0,null,null],
 	[1796183794,250,1,250.0,null,null],
 	[1796270230,null,1,null,null,-9.0],
+	[1796356607,null,1,null,null,-9.0],
 ]};

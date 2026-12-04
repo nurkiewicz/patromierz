@@ -1506,4 +1506,5 @@ profiles["MetalNews_pl"] = {
 	[1796097128,null,11,null,null,null],
 	[1796183531,null,11,null,null,null],
 	[1796269960,null,11,null,null,null],
+	[1796356337,null,11,null,null,null],
 ]};
