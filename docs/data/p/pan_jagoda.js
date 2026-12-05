@@ -1633,4 +1633,5 @@ profiles["pan_jagoda"] = {
 	[1796183780,null,140,null,null,null],
 	[1796270215,null,140,null,null,null],
 	[1796356592,null,140,null,null,null],
+	[1796443002,null,139,null,null,null],
 ]};

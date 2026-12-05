@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["przezmaryjedojezusa"] = {
+"name": "Przez Maryję do Jezusa",
+"snapshots": [
+	[1796443210,30,1,30.0,30,null],
+]};

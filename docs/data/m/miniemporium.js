@@ -1591,4 +1591,5 @@ profiles["miniemporium"] = {
 	[1796183562,null,22,null,null,null],
 	[1796269994,null,22,null,null,null],
 	[1796356369,null,22,null,null,null],
+	[1796442781,null,22,null,null,null],
 ]};
