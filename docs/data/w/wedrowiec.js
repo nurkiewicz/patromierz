@@ -630,4 +630,5 @@ profiles["wedrowiec"] = {
 	[1796270899,85,null,null,5170,null],
 	[1796357274,85,null,null,5170,null],
 	[1796443687,135,null,null,5220,2.0],
+	[1796530054,135,null,null,5220,2.0],
 ]};

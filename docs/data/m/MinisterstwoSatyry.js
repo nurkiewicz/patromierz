@@ -374,4 +374,5 @@ profiles["MinisterstwoSatyry"] = {
 	[1796269994,null,144,null,null,null],
 	[1796356369,null,144,null,null,null],
 	[1796442781,null,144,null,null,null],
+	[1796529159,null,144,null,null,null],
 ]};

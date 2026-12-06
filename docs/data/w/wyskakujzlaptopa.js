@@ -1238,4 +1238,5 @@ profiles["wyskakujzlaptopa"] = {
 	[1796271020,56,4,14.0,null,null],
 	[1796357397,56,4,14.0,null,null],
 	[1796443807,56,4,14.0,null,null],
+	[1796530174,56,3,18.66,null,null],
 ]};

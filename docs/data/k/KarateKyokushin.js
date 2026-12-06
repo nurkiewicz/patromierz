@@ -1242,4 +1242,5 @@ profiles["KarateKyokushin"] = {
 	[1796269645,null,1,null,2231,null],
 	[1796356025,null,1,null,2231,null],
 	[1796442438,null,1,null,2231,null],
+	[1796528820,null,1,null,2231,null],
 ]};
