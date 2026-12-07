@@ -1,6 +1,6 @@
 var profiles = (profiles === undefined) ? {} : profiles;
 profiles["swimm-pl"] = {
-"name": "Swimm PL",
+"name": "SwimmPL.com",
 "snapshots": [
 	[1788663829,15,2,7.5,15,null],
 	[1788750306,50,5,10.0,50,null],
@@ -91,4 +91,5 @@ profiles["swimm-pl"] = {
 	[1796357073,55,6,9.16,155,null],
 	[1796443484,55,6,9.16,155,null],
 	[1796529853,55,6,9.16,170,null],
+	[1796616259,55,6,9.16,205,null],
 ]};

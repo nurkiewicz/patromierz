@@ -727,4 +727,5 @@ profiles["SzeptInnegoSwiata"] = {
 	[1796357088,190,4,47.5,null,null],
 	[1796443500,190,4,47.5,null,null],
 	[1796529868,190,4,47.5,null,null],
+	[1796616274,190,4,47.5,null,null],
 ]};

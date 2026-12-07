@@ -4,4 +4,5 @@ profiles["cichylokator"] = {
 "snapshots": [
 	[1796441912,null,5,null,null,null],
 	[1796528293,null,6,null,null,null],
+	[1796614693,130,6,21.66,null,null],
 ]};
