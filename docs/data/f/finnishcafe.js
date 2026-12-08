@@ -626,4 +626,5 @@ profiles["finnishcafe"] = {
 	[1796442125,50,null,null,3355,null],
 	[1796528505,50,null,null,3355,null],
 	[1796614905,50,null,null,3355,null],
+	[1796701317,50,null,null,3355,null],
 ]};

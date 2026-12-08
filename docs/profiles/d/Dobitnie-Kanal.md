@@ -1,9 +1,9 @@
 ---
-title: Mariusz Staniszewski | Statystyki patronite.pl | Patromierz
+title: "Mariusz Staniszewski i Wiktor \u015Awietlik | Statystyki patronite.pl | Patromierz"
 
 permalink: /Dobitnie-Kanal
 ---
 
-# [Mariusz Staniszewski](https://patronite.pl/Dobitnie-Kanal)
+# [Mariusz Staniszewski i Wiktor Świetlik](https://patronite.pl/Dobitnie-Kanal)
 
 {% include profile.md name="Dobitnie-Kanal" prefix="d" %}

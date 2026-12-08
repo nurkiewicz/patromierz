@@ -998,4 +998,5 @@ profiles["K_RAMBOL"] = {
 	[1796442412,70,null,null,null,2.0],
 	[1796528791,70,null,null,null,2.0],
 	[1796615193,75,null,null,null,2.0],
+	[1796701601,75,null,null,null,2.0],
 ]};

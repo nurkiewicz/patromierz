@@ -1,6 +1,6 @@
 var profiles = (profiles === undefined) ? {} : profiles;
 profiles["Dobitnie-Kanal"] = {
-"name": "Mariusz Staniszewski",
+"name": "Mariusz Staniszewski i Wiktor Świetlik",
 "snapshots": [
 	[1713927876,50,1,50.0,50,null],
 	[1714014242,50,1,50.0,50,null],
@@ -888,4 +888,5 @@ profiles["Dobitnie-Kanal"] = {
 	[1796441994,670,22,30.45,20460,null],
 	[1796528374,670,22,30.45,20460,null],
 	[1796614775,670,21,31.9,20460,null],
+	[1796701186,670,21,31.9,20460,null],
 ]};

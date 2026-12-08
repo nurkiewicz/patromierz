@@ -824,4 +824,5 @@ profiles["PodkastTygodnikaPowszechnego"] = {
 	[1796443102,null,60,null,null,null],
 	[1796529474,null,60,null,null,null],
 	[1796615881,null,60,null,null,null],
+	[1796702296,null,60,null,null,null],
 ]};
