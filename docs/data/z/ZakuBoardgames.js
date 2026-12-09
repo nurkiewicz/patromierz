@@ -925,4 +925,5 @@ profiles["ZakuBoardgames"] = {
 	[1796530195,null,149,null,null,null],
 	[1796616599,null,150,null,null,null],
 	[1796703022,null,148,null,null,null],
+	[1796789419,null,150,null,null,null],
 ]};

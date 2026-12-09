@@ -147,4 +147,5 @@ profiles["Niezbadane-Krainy"] = {
 	[1796529289,null,1,null,180,-1.0],
 	[1796615694,null,1,null,180,null],
 	[1796702110,null,1,null,180,null],
+	[1796788511,null,1,null,180,null],
 ]};

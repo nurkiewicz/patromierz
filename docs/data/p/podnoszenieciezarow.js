@@ -453,4 +453,5 @@ profiles["podnoszenieciezarow"] = {
 	[1796529476,null,13,null,null,null],
 	[1796615883,null,13,null,null,null],
 	[1796702297,null,13,null,null,null],
+	[1796788700,null,12,null,null,null],
 ]};

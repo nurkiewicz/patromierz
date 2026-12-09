@@ -1,6 +1,6 @@
 var profiles = (profiles === undefined) ? {} : profiles;
 profiles["lepsiezycie"] = {
-"name": "Stowarzyszenie lePsie życie",
+"name": "Stowarzyszenie LEPSIE ŻYCIE",
 "snapshots": [
 	[1686972491,180,5,36.0,180,null],
 	[1687058895,255,8,31.87,255,null],
@@ -1102,4 +1102,5 @@ profiles["lepsiezycie"] = {
 	[1796528984,1790,33,54.24,84005,-5.0],
 	[1796615385,1790,33,54.24,84005,-3.0],
 	[1796701794,1790,33,54.24,84065,-3.0],
+	[1796788200,1790,33,54.24,84115,-3.0],
 ]};
