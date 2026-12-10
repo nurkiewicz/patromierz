@@ -168,4 +168,5 @@ profiles["klubprzedsiebiorczychmam"] = {
 	[1796615266,null,1,null,60,null],
 	[1796701675,null,1,null,60,null],
 	[1796788080,null,1,null,60,null],
+	[1796874495,null,1,null,60,null],
 ]};

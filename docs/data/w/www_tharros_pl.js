@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["www_tharros_pl"] = {
+"name": "Tharros RolePlay 2.0",
+"snapshots": [
+	[1796875806,1640,23,71.3,4530,null],
+]};

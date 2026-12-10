@@ -654,4 +654,5 @@ profiles["wisnia_art-patronite_pl"] = {
 	[1796616483,null,1,null,1350,-2.0],
 	[1796702904,null,1,null,1350,-2.0],
 	[1796789301,null,1,null,1350,-2.0],
+	[1796875723,null,1,null,1350,-2.0],
 ]};

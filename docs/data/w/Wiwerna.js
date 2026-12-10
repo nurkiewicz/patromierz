@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["Wiwerna"] = {
+"name": "Wiwerna Fantasy Events",
+"snapshots": [
+	[1796875724,110,2,55.0,110,null],
+]};

@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["FundacjaCzterySerca"] = {
+"name": "Fundacja „Cztery Serca”",
+"snapshots": [
+	[1796874169,10,2,5.0,20,null],
+]};

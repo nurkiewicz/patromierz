@@ -1193,4 +1193,5 @@ profiles["majowanie"] = {
 	[1796615459,null,32,null,null,null],
 	[1796701870,null,32,null,null,null],
 	[1796788275,null,31,null,null,null],
+	[1796874691,null,30,null,null,null],
 ]};
