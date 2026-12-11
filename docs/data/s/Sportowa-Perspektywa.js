@@ -1569,4 +1569,5 @@ profiles["Sportowa-Perspektywa"] = {
 	[1796702628,null,7,null,null,null],
 	[1796789027,null,7,null,null,null],
 	[1796875446,null,7,null,null,null],
+	[1796961881,null,7,null,null,null],
 ]};

@@ -11,4 +11,5 @@ profiles["KONSTELACJA_DeLaFunk"] = {
 	[1796701696,75,null,null,null,null],
 	[1796788101,75,null,null,null,null],
 	[1796874517,75,null,null,null,null],
+	[1796960932,75,null,null,null,null],
 ]};

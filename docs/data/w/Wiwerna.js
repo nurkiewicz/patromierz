@@ -3,4 +3,5 @@ profiles["Wiwerna"] = {
 "name": "Wiwerna Fantasy Events",
 "snapshots": [
 	[1796875724,110,2,55.0,110,null],
+	[1796962164,130,3,43.33,130,null],
 ]};

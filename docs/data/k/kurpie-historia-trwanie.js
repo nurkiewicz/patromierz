@@ -1244,4 +1244,5 @@ profiles["kurpie-historia-trwanie"] = {
 	[1796701763,null,1,null,2690,null],
 	[1796788168,null,1,null,2690,null],
 	[1796874581,null,1,null,2690,null],
+	[1796961005,null,1,null,2690,null],
 ]};

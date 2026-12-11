@@ -1572,4 +1572,5 @@ profiles["nurkowanie-webinaria"] = {
 	[1796702131,null,7,null,null,null],
 	[1796788531,null,7,null,null,null],
 	[1796874946,null,6,null,null,null],
+	[1796961377,null,6,null,null,null],
 ]};

@@ -3,4 +3,5 @@ profiles["FundacjaCzterySerca"] = {
 "name": "Fundacja „Cztery Serca”",
 "snapshots": [
 	[1796874169,10,2,5.0,20,null],
+	[1796960580,10,2,5.0,20,null],
 ]};

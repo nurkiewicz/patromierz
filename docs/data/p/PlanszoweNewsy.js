@@ -1081,4 +1081,5 @@ profiles["PlanszoweNewsy"] = {
 	[1796702276,null,168,null,null,null],
 	[1796788679,null,166,null,null,null],
 	[1796875094,null,165,null,null,null],
+	[1796961525,null,165,null,null,null],
 ]};

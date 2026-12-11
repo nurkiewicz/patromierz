@@ -123,4 +123,5 @@ profiles["TriCity"] = {
 	[1796702798,null,61,null,null,null],
 	[1796789195,null,60,null,null,null],
 	[1796875616,null,60,null,null,null],
+	[1796962054,null,58,null,null,null],
 ]};
