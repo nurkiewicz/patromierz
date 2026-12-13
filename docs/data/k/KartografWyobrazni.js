@@ -22,4 +22,5 @@ profiles["KartografWyobrazni"] = {
 	[1796874455,20,1,20.0,null,null],
 	[1796960867,20,1,20.0,null,null],
 	[1797047269,20,1,20.0,null,null],
+	[1797133680,20,1,20.0,null,null],
 ]};
