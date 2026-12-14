@@ -22,4 +22,5 @@ profiles["BezCisnienia"] = {
 	[1796960214,null,6,null,null,null],
 	[1797046626,null,6,null,null,null],
 	[1797133032,null,6,null,null,null],
+	[1797219398,null,7,null,null,null],
 ]};
