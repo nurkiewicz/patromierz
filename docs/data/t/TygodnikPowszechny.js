@@ -469,4 +469,5 @@ profiles["TygodnikPowszechny"] = {
 	[1797048455,null,59,null,null,null],
 	[1797134864,null,59,null,null,null],
 	[1797221204,null,59,null,null,null],
+	[1797307674,null,59,null,null,null],
 ]};
