@@ -1106,4 +1106,5 @@ profiles["autobusy_slawka"] = {
 	[1797132991,49,1,49.0,null,null],
 	[1797219357,49,1,49.0,null,null],
 	[1797305778,49,1,49.0,null,null],
+	[1797392176,null,1,null,null,-2.0],
 ]};

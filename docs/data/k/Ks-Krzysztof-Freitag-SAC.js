@@ -1250,4 +1250,5 @@ profiles["Ks-Krzysztof-Freitag-SAC"] = {
 	[1797133780,10,null,null,4275,null],
 	[1797220134,10,null,null,4275,null],
 	[1797306570,10,1,10.0,4285,null],
+	[1797392961,10,1,10.0,4285,null],
 ]};

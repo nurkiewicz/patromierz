@@ -1378,4 +1378,5 @@ profiles["patronite_plmacierzynski"] = {
 	[1797134264,752,20,37.6,null,null],
 	[1797220607,752,20,37.6,null,null],
 	[1797307057,742,20,37.1,null,null],
+	[1797393449,742,20,37.1,null,null],
 ]};

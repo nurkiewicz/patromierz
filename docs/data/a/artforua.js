@@ -1,6 +1,6 @@
 var profiles = (profiles === undefined) ? {} : profiles;
 profiles["artforua"] = {
-"name": "Maciej Zdanowicz",
+"name": "ARTforUA | Maciej Zdanowicz",
 "snapshots": [
 	[1763091282,405,4,101.25,405,null],
 	[1763177690,405,4,101.25,405,null],
@@ -385,4 +385,5 @@ profiles["artforua"] = {
 	[1797132972,465,5,93.0,5790,null],
 	[1797219340,465,5,93.0,5790,null],
 	[1797305760,465,5,93.0,5790,null],
+	[1797392157,465,5,93.0,5850,null],
 ]};
