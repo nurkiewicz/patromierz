@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["saczinfo"] = {
+"name": "sączinfo.pl",
+"snapshots": [
+	[1797480162,10,1,10.0,10,null],
+]};
