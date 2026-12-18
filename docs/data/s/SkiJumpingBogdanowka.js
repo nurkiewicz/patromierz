@@ -269,4 +269,5 @@ profiles["SkiJumpingBogdanowka"] = {
 	[1797307433,35,1,35.0,315,null],
 	[1797393812,35,1,35.0,315,null],
 	[1797480221,35,null,null,315,null],
+	[1797566593,35,null,null,315,null],
 ]};

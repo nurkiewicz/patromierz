@@ -3,4 +3,5 @@ profiles["Szeryf"] = {
 "name": "SzeryfUSA",
 "snapshots": [
 	[1797480338,250,7,35.71,250,null],
+	[1797566710,310,8,38.75,310,null],
 ]};
