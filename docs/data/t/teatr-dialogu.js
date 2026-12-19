@@ -1,0 +1,6 @@
+var profiles = (profiles === undefined) ? {} : profiles;
+profiles["teatr-dialogu"] = {
+"name": "Teatr Dialogu",
+"snapshots": [
+	[1797653173,420,2,210.0,420,null],
+]};

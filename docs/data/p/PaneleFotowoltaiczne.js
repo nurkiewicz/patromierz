@@ -1345,4 +1345,5 @@ profiles["PaneleFotowoltaiczne"] = {
 	[1797393429,null,10,null,null,null],
 	[1797479835,null,10,null,null,null],
 	[1797566213,null,10,null,null,null],
+	[1797652630,null,10,null,null,null],
 ]};
