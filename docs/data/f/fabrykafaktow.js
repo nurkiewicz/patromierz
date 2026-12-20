@@ -36,4 +36,5 @@ profiles["fabrykafaktow"] = {
 	[1797478907,200,1,200.0,200,null],
 	[1797565297,200,null,null,200,null],
 	[1797651706,200,null,null,200,null],
+	[1797738093,200,null,null,200,null],
 ]};

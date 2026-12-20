@@ -6,4 +6,5 @@ profiles["rydz_tworzy"] = {
 	[1797480155,null,1,null,null,null],
 	[1797566529,null,2,null,null,null],
 	[1797652953,null,2,null,null,null],
+	[1797739332,null,2,null,null,null],
 ]};
