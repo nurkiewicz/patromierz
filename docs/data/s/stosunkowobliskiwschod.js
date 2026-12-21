@@ -1036,4 +1036,5 @@ profiles["stosunkowobliskiwschod"] = {
 	[1797566666,20,1,20.0,null,null],
 	[1797653091,20,1,20.0,null,null],
 	[1797739471,20,null,null,null,null],
+	[1797825873,20,null,null,null,null],
 ]};

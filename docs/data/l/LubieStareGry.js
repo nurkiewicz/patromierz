@@ -1049,4 +1049,5 @@ profiles["LubieStareGry"] = {
 	[1797565846,20,null,null,4676,null],
 	[1797652259,20,null,null,4676,null],
 	[1797738639,20,null,null,4676,null],
+	[1797825040,20,null,null,4676,null],
 ]};
