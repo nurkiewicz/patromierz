@@ -30,4 +30,5 @@ profiles["finomanka"] = {
 	[1797651736,50,null,null,3365,null],
 	[1797738122,50,null,null,3385,null],
 	[1797824525,50,null,null,3385,null],
+	[1797910919,50,null,null,3385,null],
 ]};
