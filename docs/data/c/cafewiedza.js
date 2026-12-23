@@ -423,4 +423,5 @@ profiles["cafewiedza"] = {
 	[1796614659,6,null,null,219,null],
 	[1796701070,6,null,null,219,null],
 	[1796787469,6,null,null,219,null],
+	[1797997081,6,1,6.0,225,null],
 ]};

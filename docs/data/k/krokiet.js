@@ -858,4 +858,5 @@ profiles["krokiet"] = {
 	[1797738533,75,null,null,null,null],
 	[1797824932,75,null,null,null,null],
 	[1797911326,50,null,null,null,-1.0],
+	[1797997743,50,null,null,null,-1.0],
 ]};
