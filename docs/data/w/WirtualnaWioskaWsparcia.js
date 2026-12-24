@@ -1475,4 +1475,5 @@ profiles["WirtualnaWioskaWsparcia"] = {
 	[1797826128,null,550,null,null,null],
 	[1797912491,null,551,null,null,null],
 	[1797998939,null,552,null,null,null],
+	[1798085366,null,552,null,null,null],
 ]};

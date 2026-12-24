@@ -799,4 +799,5 @@ profiles["PortfelAkcyjny"] = {
 	[1797825553,null,8,null,null,null],
 	[1797911930,null,8,null,null,null],
 	[1797998364,null,8,null,null,null],
+	[1798084784,null,8,null,null,null],
 ]};
