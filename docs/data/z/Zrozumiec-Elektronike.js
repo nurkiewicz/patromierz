@@ -1408,4 +1408,5 @@ profiles["Zrozumiec-Elektronike"] = {
 	[1797912652,null,1326,null,null,null],
 	[1797999103,null,1329,null,null,null],
 	[1798085535,null,1326,null,null,null],
+	[1798171963,null,1326,null,null,null],
 ]};

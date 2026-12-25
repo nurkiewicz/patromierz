@@ -640,4 +640,5 @@ profiles["portal-kujawski"] = {
 	[1797911928,230,null,null,4725,2.0],
 	[1797998362,230,null,null,4725,null],
 	[1798084782,230,null,null,4725,null],
+	[1798171193,230,null,null,4775,null],
 ]};
